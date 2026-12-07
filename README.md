@@ -1,2 +1,1 @@
-# wdbloog-plan-pinterest
-Public Pinterest promotional assets for WDBloog Plan Studio.
+WDBloog Plan Studio promotional assets. Work in progress — do not import the CSV until all 180 images are published.
